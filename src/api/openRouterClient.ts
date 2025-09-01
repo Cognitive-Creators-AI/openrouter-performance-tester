@@ -61,7 +61,7 @@ export class OpenRouterClient {
                     'Content-Type': 'application/json',
                     'Accept': 'text/event-stream',
                     'Content-Length': Buffer.byteLength(postData),
-                    'HTTP-Referer': 'https://github.com/Cognitive-Creators-AI/-openrouter-performance-tester',
+                    'HTTP-Referer': 'https://github.com/aetheronhq/-openrouter-performance-tester',
                     'X-Title': 'ORPT Performance Test',
                     'User-Agent': 'ORPT'
                 }
